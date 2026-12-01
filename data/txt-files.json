@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T11:25:05.950Z",
-  "totalFiles": 253,
+  "generatedAt": "2026-12-01T11:14:34.846Z",
+  "totalFiles": 256,
   "filesWithPdf": 58,
-  "epubFiles": 177,
+  "epubFiles": 180,
   "directory": "/data",
   "type": "txt",
   "files": [
@@ -132,6 +132,24 @@
       "formattedSize": "410.01 KB"
     },
     {
+      "originalName": "115096452_人生财富靠康波_周金涛.epub",
+      "displayName": "人生财富靠康波_周金涛",
+      "path": "/data/115096452_人生财富靠康波_周金涛.epub",
+      "size": 73900380,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "经管商业类",
+        "经济学入门",
+        "价值投资"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "70.48 MB"
+    },
+    {
       "originalName": "115649432_Deep End_Ali Hazelwood.epub",
       "displayName": "Deep End_Ali Hazelwood",
       "path": "/data/115649432_Deep End_Ali Hazelwood.epub",
@@ -238,6 +256,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "1.29 MB"
+    },
+    {
+      "originalName": "11677204_小镇喧嚣_一个乡镇政治运作的演绎与阐释_吴毅.epub",
+      "displayName": "小镇喧嚣_一个乡镇政治运作的演绎与阐释_吴毅",
+      "path": "/data/11677204_小镇喧嚣_一个乡镇政治运作的演绎与阐释_吴毅.epub",
+      "size": 1045313,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "社科历史类",
+        "政治学",
+        "乡土"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "1020.81 KB"
     },
     {
       "originalName": "11685768_法医秦明系列（全8册）_法医秦明 [法医秦明].epub",
@@ -1335,6 +1371,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "879.03 KB"
+    },
+    {
+      "originalName": "17131034_鳄鱼手记（女性文学经典 震惊中文世界的爱情物语 精装纪念典藏版 理想国出品）_邱妙津.epub",
+      "displayName": "鳄鱼手记（女性文学经典 震惊中文世界的爱情物语 精装纪念典藏版 理想国出品）_邱妙津",
+      "path": "/data/17131034_鳄鱼手记（女性文学经典 震惊中文世界的爱情物语 精装纪念典藏版 理想国出品）_邱妙津.epub",
+      "size": 471781,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "中国现当代文学",
+        "女性文学",
+        "言情向"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "460.72 KB"
     },
     {
       "originalName": "17276890_焦虑的人 = Folk Med Ångest_[瑞典] 弗雷德里克 · 巴克曼 (Fredrik Backman) 著 ; 孙璐 译.epub",
