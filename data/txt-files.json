@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T11:14:34.846Z",
-  "totalFiles": 256,
+  "generatedAt": "2026-12-04T11:14:52.673Z",
+  "totalFiles": 260,
   "filesWithPdf": 58,
-  "epubFiles": 180,
+  "epubFiles": 184,
   "directory": "/data",
   "type": "txt",
   "files": [
@@ -1463,6 +1463,24 @@
       "formattedSize": "428.77 KB"
     },
     {
+      "originalName": "17504714_钱穆国学作品集：《中国历代政治得失》《国史大纲》《中华文化十二讲》《中国历史精神》《中国思想史》《人生十论》《宋明理学概述》《国学概论》《中国史学名著》_钱穆.epub",
+      "displayName": "钱穆国学作品集：《中国历代政治得失》《国史大纲》《中华文化十二讲》《中国历史精神》《中国思想史》《人生十论》《宋明理学概述》《国学概论》《中国史学名著》_钱穆",
+      "path": "/data/17504714_钱穆国学作品集：《中国历代政治得失》《国史大纲》《中华文化十二讲》《中国历史精神》《中国思想史》《人生十论》《宋明理学概述》《国学概论》《中国史学名著》_钱穆.epub",
+      "size": 22737950,
+      "isDuplicate": false,
+      "cover": "/data/cover/中国历代政治得失.jpg",
+      "tags": [
+        "社科历史类",
+        "国学",
+        "思想史"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "21.68 MB"
+    },
+    {
       "originalName": "17554756_The Thursday Murder Club. A Novel_Richard Osman.epub",
       "displayName": "The Thursday Murder Club. A Novel_Richard Osman",
       "path": "/data/17554756_The Thursday Murder Club. A Novel_Richard Osman.epub",
@@ -1479,6 +1497,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "2.14 MB"
+    },
+    {
+      "originalName": "17747520_明朝那些事儿(套装全7册) (中国历史那些事儿系列)_当年明月.epub",
+      "displayName": "明朝那些事儿(套装全7册) (中国历史那些事儿系列)_当年明月",
+      "path": "/data/17747520_明朝那些事儿(套装全7册) (中国历史那些事儿系列)_当年明月.epub",
+      "size": 89823518,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "中国历史",
+        "古代史",
+        "历史考据"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "85.66 MB"
     },
     {
       "originalName": "17869390_$100M Offers_ How To Make Offers So Good People Feel Stupid Saying No_Alex Hormozi.epub",
@@ -2126,6 +2162,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "1.42 MB"
+    },
+    {
+      "originalName": "28213938_西西弗神话（诺贝尔文学奖得主代表作品 影响一代欧洲年轻人的生活启示录）_阿尔贝·加缪 袁筱一.epub",
+      "displayName": "西西弗神话（诺贝尔文学奖得主代表作品 影响一代欧洲年轻人的生活启示录）_阿尔贝·加缪 袁筱一",
+      "path": "/data/28213938_西西弗神话（诺贝尔文学奖得主代表作品 影响一代欧洲年轻人的生活启示录）_阿尔贝·加缪 袁筱一.epub",
+      "size": 2238837,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "哲学、伦理学",
+        "哲学随笔",
+        "成长感悟"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "2.14 MB"
     },
     {
       "originalName": "28354684_Man’s Search for Meaning_Viktor E. Frankl.epub",
@@ -2899,6 +2953,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "393.97 KB"
+    },
+    {
+      "originalName": "5598361_东晋门阀政治_田余庆.epub",
+      "displayName": "东晋门阀政治_田余庆",
+      "path": "/data/5598361_东晋门阀政治_田余庆.epub",
+      "size": 579778,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "社科历史类",
+        "古代史",
+        "历史考据"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "566.19 KB"
     },
     {
       "originalName": "5706575_杀死一只知更鸟_哈珀·李(美) 著, 高红梅 译.epub",
