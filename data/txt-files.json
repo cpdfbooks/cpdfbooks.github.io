@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T11:14:52.673Z",
-  "totalFiles": 260,
+  "generatedAt": "2026-12-07T11:11:12.287Z",
+  "totalFiles": 264,
   "filesWithPdf": 58,
-  "epubFiles": 184,
+  "epubFiles": 188,
   "directory": "/data",
   "type": "txt",
   "files": [
@@ -1176,6 +1176,24 @@
       "formattedSize": "1.04 MB"
     },
     {
+      "originalName": "13858713_穷查理宝典 _ 查理 · 芒格智慧箴言录 = Poor Charlie’s Almanack_ The Wit and Wisdom of Charles T_[美] 查理 · 芒格 (Charles T. Munge.epub",
+      "displayName": "穷查理宝典 _ 查理 · 芒格智慧箴言录 = Poor Charlie’s Almanack_ The Wit and Wisdom of Charles T_[美] 查理 · 芒格 (Charles T. Munge",
+      "path": "/data/13858713_穷查理宝典 _ 查理 · 芒格智慧箴言录 = Poor Charlie’s Almanack_ The Wit and Wisdom of Charles T_[美] 查理 · 芒格 (Charles T. Munge.epub",
+      "size": 51642650,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "经管商业类",
+        "价值投资",
+        "个人成长"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "49.25 MB"
+    },
+    {
       "originalName": "13892835_沧浪之水.epub",
       "displayName": "沧浪之水",
       "path": "/data/13892835_沧浪之水.epub",
@@ -1479,6 +1497,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "21.68 MB"
+    },
+    {
+      "originalName": "17521902_思考, 快与慢 = Thinking, Fast and Slow_[美] 丹尼尔 · 卡尼曼 (Daniel Kah.epub",
+      "displayName": "思考, 快与慢 = Thinking, Fast and Slow_[美] 丹尼尔 · 卡尼曼 (Daniel Kah",
+      "path": "/data/17521902_思考, 快与慢 = Thinking, Fast and Slow_[美] 丹尼尔 · 卡尼曼 (Daniel Kah.epub",
+      "size": 980286,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "心理学、大众心理",
+        "认知心理学",
+        "大众心理学"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "957.31 KB"
     },
     {
       "originalName": "17554756_The Thursday Murder Club. A Novel_Richard Osman.epub",
@@ -2198,6 +2234,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "1.01 MB"
+    },
+    {
+      "originalName": "28499467_史记_司马迁.epub",
+      "displayName": "史记_司马迁",
+      "path": "/data/28499467_史记_司马迁.epub",
+      "size": 5258247,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "社科历史类",
+        "古代史",
+        "国学"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "5.01 MB"
     },
     {
       "originalName": "2884498_The Mom Test_ How to Talk to Customers and Learn If Your Business is a Good Idea_Rob Fitzpatrick.epub",
@@ -3043,6 +3097,24 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "387.14 KB"
+    },
+    {
+      "originalName": "5722612_牛奶可乐经济学套装(全四册)_罗伯特·弗兰克.epub",
+      "displayName": "牛奶可乐经济学套装(全四册)_罗伯特·弗兰克",
+      "path": "/data/5722612_牛奶可乐经济学套装(全四册)_罗伯特·弗兰克.epub",
+      "size": 51642650,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [
+        "经管商业类",
+        "经济学入门",
+        "商业思维"
+      ],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "49.25 MB"
     },
     {
       "originalName": "5723231_傲慢与偏见.epub",
