@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T11:14:42.580Z",
-  "totalFiles": 270,
+  "generatedAt": "2026-12-16T11:09:59.656Z",
+  "totalFiles": 274,
   "filesWithPdf": 58,
-  "epubFiles": 194,
+  "epubFiles": 198,
   "directory": "/data",
   "type": "txt",
   "files": [
@@ -202,6 +202,20 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "699.81 KB"
+    },
+    {
+      "originalName": "116428506_九诗心：暗夜里的文学启明_黄晓丹.epub",
+      "displayName": "九诗心：暗夜里的文学启明_黄晓丹",
+      "path": "/data/116428506_九诗心：暗夜里的文学启明_黄晓丹.epub",
+      "size": 2256466,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "2.15 MB"
     },
     {
       "originalName": "116456200_Sunrise on the Reaping (A Hunger Games Novel)_Suzanne Collins.epub",
@@ -1751,6 +1765,20 @@
       "formattedSize": "111.67 KB"
     },
     {
+      "originalName": "19142446_毛泽东传_逢先知, 金冲及, 中共中央文献.epub",
+      "displayName": "毛泽东传_逢先知, 金冲及, 中共中央文献",
+      "path": "/data/19142446_毛泽东传_逢先知, 金冲及, 中共中央文献.epub",
+      "size": 16425710,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "15.66 MB"
+    },
+    {
       "originalName": "2027010_To Kill A Mockingbird_Harper Lee.epub",
       "displayName": "To Kill A Mockingbird_Harper Lee",
       "path": "/data/2027010_To Kill A Mockingbird_Harper Lee.epub",
@@ -1767,6 +1795,20 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "251.89 KB"
+    },
+    {
+      "originalName": "21489610_毛泽东私人医生回忆录 = The Private Life of Chairman Mao_李志绥 著 ; 戴鸿超 译.epub",
+      "displayName": "毛泽东私人医生回忆录 = The Private Life of Chairman Mao_李志绥 著 ; 戴鸿超 译",
+      "path": "/data/21489610_毛泽东私人医生回忆录 = The Private Life of Chairman Mao_李志绥 著 ; 戴鸿超 译.epub",
+      "size": 955903,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "933.5 KB"
     },
     {
       "originalName": "21623847_纳瓦尔宝典：财富与幸福指南 = The Almanack of Naval Ravikant_ A Guide to Wealth and Happiness.epub",
@@ -3007,6 +3049,20 @@
       "preview": "",
       "type": "epub",
       "formattedSize": "2.81 MB"
+    },
+    {
+      "originalName": "5449061_终身成长：重新定义成功的思维模式 = Mindset_ The New Psychology of Success_[美] 卡罗尔·德韦克 (Carol S. Dwe.epub",
+      "displayName": "终身成长：重新定义成功的思维模式 = Mindset_ The New Psychology of Success_[美] 卡罗尔·德韦克 (Carol S. Dwe",
+      "path": "/data/5449061_终身成长：重新定义成功的思维模式 = Mindset_ The New Psychology of Success_[美] 卡罗尔·德韦克 (Carol S. Dwe.epub",
+      "size": 499839,
+      "isDuplicate": false,
+      "cover": null,
+      "tags": [],
+      "pdfPath": null,
+      "hasPdf": false,
+      "preview": "",
+      "type": "epub",
+      "formattedSize": "488.12 KB"
     },
     {
       "originalName": "5450864_中国历代政治得失_钱穆.epub",
