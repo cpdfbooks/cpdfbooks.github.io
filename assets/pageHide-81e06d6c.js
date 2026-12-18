@@ -1,0 +1,1 @@
+function e(e){let t=0;const i=()=>{const i=Date.now();i-t<800||(t=i,e())},n=()=>{"hidden"===document.visibilityState&&i()};return document.addEventListener("visibilitychange",n),window.addEventListener("pagehide",i),()=>{document.removeEventListener("visibilitychange",n),window.removeEventListener("pagehide",i)}}export{e as l};
